@@ -36,7 +36,7 @@ footer {
 }
 
 h1 {
-    margin-left: 50px;
+    margin-left: 150px;
     font-size: 48px;
     color: #004aad;
     font-family: sans-serif;
@@ -45,7 +45,7 @@ h1 {
 
 h2 {
     margin-top: 120px;
-    margin-left: 50px;
+    margin-left: 150px;
     font-size: 36px;
     color: #004aad;
     font-family: sans-serif;
@@ -61,15 +61,35 @@ h3 {
 }
 
 .fotografci1 {
-    margin-left: 50px;
+    margin-left: 150px;
     width: 500px;
     height: auto;
     border-radius: 10px;
 }
 
-.anasayfa-hero {
+.hero {
     display: flex;
     flex-direction: row;
+    margin-bottom: 50px;
+}
+
+#anasayfa-hizmetler-buton {
+    margin-left: 55px;
+    margin-top: 10px;
+    padding: 15px;
+    background-color: #004aad;
+    color: white;
+    border: none;
+    border-radius: 10px;
+    font-size: 16px;
+}
+
+#anasayfa-hizmetler-buton:hover {
+    background-color: #00c3ff;
+}
+
+.anasayfa-hero-text {
+    margin-right: 150px;
 }
 
 ul {
@@ -89,8 +109,7 @@ nav a {
 }
 
 nav a:hover {
-    text-decoration: underline;
-    text-decoration-color: #00c3ff;
+    color: #00c3ff;
 }
 
 .logo {
@@ -111,6 +130,87 @@ nav a:hover {
     font-weight: bold;
 }
 
+table {
+    margin-left: 150px;
+    margin-top: 20px;
+    border: 1px solid #004aad;
+    border-collapse: collapse;
+    margin-bottom: 50px;
+}
+
+th, td {
+    padding-top: 10px;
+    padding-bottom: 10px;
+    padding-right: 500px;
+    padding-left: 20px;
+    border: 1px solid #004aad;
+    text-align: left;
+    font-family: sans-serif;
+}
+
+form {
+    margin-right: 150px;
+    margin-left: 150px;
+    margin-top: 20px;
+    margin-bottom: 50px;
+    padding: 20px;
+    background-color: #f2f2f2;
+    border-radius: 10px;
+}
+
+input {
+    width: 98%;
+    padding: 10px;
+    margin-bottom: 10px;
+    border: 1px solid #004aad;
+    border-radius: 5px;
+}
+
+textarea {
+    width: 98%;
+    padding: 10px;
+    margin-bottom: 10px;
+    border: 1px solid #004aad;
+    border-radius: 5px;
+}
+
+#iletisim-gonder-buton {
+    padding: 15px;
+    background-color: #004aad;
+    color: white;
+    border-radius: 10px;
+    border: none;
+}
+
+select {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 10px;
+    border: 1px solid #004aad;
+    border-radius: 5px;
+}
+
+iframe {
+    margin-right: 150px;
+    margin-left: 150px;
+    margin-bottom: 50px;
+    width: 80%;
+    height: 400px;
+    border: 1px solid #004aad;
+    border-radius: 10px;
+}
+
+#iletisim-gonder-buton:hover {
+    background-color: #00c3ff;
+}
+
+th {
+    background-color: #004aad;
+    color: white;
+    font-family: sans-serif;
+    border-color: white;
+}
+
 p {
     margin-left: 5px;
     color: #474747;
@@ -127,11 +227,10 @@ p {
 .card-destesi {
     display: flex;
     flex-direction: row;
-    margin-left: 50px;
-    margin-right: 50px;
+    margin-left: 150px;
+    margin-right: 100px;
     margin-top: 20px;
-    margin-bottom: 20px;
-    width: 94%;
+    margin-bottom: 50px;
 }
 
 .card {
@@ -142,8 +241,8 @@ p {
 }
 
 main img {
-    width: 450px;
-    height: 450px;
+    width: 375px;
+    height: 375px;
     object-fit: cover;
     object-position: center;
     border-radius: 10px;
@@ -153,4 +252,113 @@ main img {
     font-size: 14px;
     color: white;
     font-family: sans-serif;
+}
+
+@media (max-width: 768px) {
+    header {
+        flex-direction: column;
+        padding: 15px;
+        text-align: center;
+    }
+
+    .logo {
+        margin-left: 0;
+        width: 60px;
+        height: 60px;
+    }
+
+    header h1 {
+        margin: 8px 0;
+        font-size: 26px;
+    }
+
+    nav {
+        height: auto;
+        margin: 8px 0 0 0;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 12px;
+    }
+
+    nav a {
+        margin-right: 0;
+        font-size: 16px;
+    }
+
+    h1, h2 {
+        margin-left: 16px;
+        margin-right: 16px;
+        font-size: 28px;
+    }
+
+    h2 {
+        margin-top: 40px;
+        font-size: 24px;
+    }
+
+    .hero {
+        flex-direction: column;
+        padding: 0 16px;
+    }
+
+    .fotografci1 {
+        margin-left: 0;
+        width: 100%;
+        height: auto;
+    }
+
+    .anasayfa-hero-text {
+        margin-right: 0;
+        margin-top: 20px;
+    }
+
+    #anasayfa-baslik,
+    #anasayfa-aciklama,
+    #anasayfa-hizmetler-buton {
+        margin-left: 0;
+    }
+
+    ul {
+        margin-left: 20px;
+    }
+
+    .card-destesi {
+        flex-direction: column;
+        margin: 20px 16px 40px 16px;
+        gap: 16px;
+    }
+
+    .card {
+        margin-right: 0;
+    }
+
+    main img {
+        width: 100%;
+        height: 240px;
+    }
+
+    form,
+    iframe {
+        margin-left: 16px;
+        margin-right: 16px;
+        width: calc(100% - 32px);
+        box-sizing: border-box;
+    }
+
+    input, textarea, select {
+        width: 100%;
+        box-sizing: border-box;
+    }
+
+    table {
+        margin-left: 16px;
+        margin-right: 16px;
+        max-width: 100%;
+        display: block;
+        overflow-x: auto;
+    }
+
+    th, td {
+        padding: 10px 14px;
+    }
 }
